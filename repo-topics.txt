@@ -1,0 +1,15 @@
+qa-automation
+sdet
+playwright
+selenium
+cypress
+api-testing
+it-job-support
+real-time-support
+performance-testing
+appium
+bdd-cucumber
+jmeter
+test-automation
+ci-cd
+remote-support

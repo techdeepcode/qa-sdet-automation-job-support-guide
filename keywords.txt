@@ -1,0 +1,46 @@
+PRIMARY KEYWORD
+QA automation SDET job support
+
+SECONDARY KEYWORDS
+Playwright job support
+Selenium job support
+Cypress help
+SDET support
+test automation job support
+API testing support
+performance testing help
+
+LONG-TAIL KEYWORDS
+real-time QA automation job support
+Playwright flaky test fix help
+Selenium Grid setup support
+Cypress CI pipeline debugging
+SDET interview job support
+RestAssured API testing help
+JMeter load test support
+mobile automation Appium help
+
+COUNTRY KEYWORDS
+QA automation job support USA
+SDET support Canada
+Selenium help UK
+QA engineer support Europe
+test automation support Australia
+SDET job support Singapore
+
+TECHNOLOGY KEYWORDS
+Playwright TypeScript help
+Selenium WebDriver support
+Cypress component testing
+Appium mobile automation
+JMeter performance testing
+k6 load testing help
+Cucumber BDD support
+pytest testing help
+
+LEAD-INTENT KEYWORDS
+urgent QA automation help
+Playwright test failing fix
+Selenium production issue support
+stuck on SDET task
+same day QA expert help
